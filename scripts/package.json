@@ -1,0 +1,12 @@
+{
+  "name": "image-downloader",
+  "version": "1.0.0",
+  "description": "Download images from centered-image-holder divs",
+  "main": "download.js",
+  "scripts": {
+    "start": "node download.js"
+  },
+  "dependencies": {
+    "puppeteer": "^21.6.0"
+  }
+}
